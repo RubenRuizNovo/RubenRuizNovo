@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="252" viewBox="0 0 1040 252" role="img" aria-labelledby="title">
+  <title id="title">Rubén Ruiz Novo · Desarrollador full-stack</title>
+  <defs>
+    <linearGradient id="fondo" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b2c"/>
+      <stop offset="1" stop-color="#132e38"/>
+    </linearGradient>
+    <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8acfc6" opacity=".24"/>
+    </pattern>
+    <clipPath id="marco">
+      <rect width="1040" height="252" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#marco)">
+    <rect width="1040" height="252" fill="url(#fondo)"/>
+    <rect x="668" width="372" height="252" fill="url(#puntos)"/>
+    <path d="M681 202h81l58-58h220M668 48h93l55 55h224" fill="none" stroke="#60cabc" stroke-opacity=".22" stroke-width="2"/>
+    <circle cx="681" cy="202" r="4" fill="#74e3cf"/>
+    <circle cx="668" cy="48" r="4" fill="#74e3cf"/>
+    <rect x="765" y="61" width="188" height="132" rx="17" fill="#102333" stroke="#40928c" stroke-width="2"/>
+    <path d="M766 92h186" stroke="#35676d" stroke-width="2"/>
+    <circle cx="785" cy="77" r="3" fill="#74e3cf"/>
+    <circle cx="797" cy="77" r="3" fill="#60999d"/>
+    <circle cx="809" cy="77" r="3" fill="#476a78"/>
+    <path d="m834 126-17 15 17 15m50-30 17 15-17 15m-17-35-16 40" fill="none" stroke="#74e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="56" y="62" width="42" height="4" rx="2" fill="#74e3cf"/>
+    <text x="56" y="132" fill="#f2f7fb" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.6">Rubén Ruiz Novo</text>
+    <text x="58" y="177" fill="#b8ddd9" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500">Desarrollador full-stack</text>
+  </g>
+</svg>
